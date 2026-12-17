@@ -1,0 +1,75 @@
+digraph G {
+graph [bgcolor="white",pad=0.35,ranksep=0.48,nodesep=0.26,fontname="Arial",fontsize=21,fontcolor="#172329",labelloc=t,label="Modelo entidad-relación\n "]
+node [style="rounded,filled",shape=box,fontname="Arial",fontsize=13,color="#bdcdd6",fontcolor="#172329",fillcolor="#f1f5f7",margin="0.18,0.12"]
+edge [fontname="Arial",fontsize=11,color="#50738c",fontcolor="#174c72",arrowsize=0.74]
+rankdir=LR
+ edge [dir=both,arrowhead=crow,arrowtail=tee]
+ plans [label="plans\nid PK",]
+
+users [label="users\nid PK",fillcolor="#174c72",fontcolor="white"]
+
+sessions [label="sessions\nid PK\nuser_id FK",]
+ users -> sessions
+resets [label="resets\nid PK\nuser_id FK",]
+ users -> resets
+merchants [label="merchants\nid PK\nowner FK",fillcolor="#174c72",fontcolor="white"]
+ users -> merchants [arrowhead=tee]
+members [label="members\nid PK\nmerchant_id FK\nuser_id FK",]
+ merchants -> members
+users -> members
+subscriptions [label="subscriptions\nid PK\nmerchant_id FK\nplan_id FK",]
+ merchants -> subscriptions
+plans -> subscriptions
+media [label="media\nid PK\nmerchant_id FK",]
+ merchants -> media
+stores [label="stores\nid PK\nmerchant_id FK\nlat, lng",fillcolor="#174c72",fontcolor="white"]
+ merchants -> stores
+ imports [label="imports\nid PK\nstore_id FK\nuser_id FK\nfingerprint, quantity"]
+ stores -> imports
+ users -> imports
+categories [label="categories\nid PK",]
+
+products [label="products\nid PK\ncreator FK\ncategory_id FK",fillcolor="#174c72",fontcolor="white"]
+ merchants -> products
+categories -> products
+product_images [label="product_images\nid PK\nproduct_id FK",]
+ products -> product_images
+offers [label="offers\nid PK\nstore_id FK\nproduct_id FK\narchived, removed_at",fillcolor="#174c72",fontcolor="white"]
+ stores -> offers
+products -> offers
+offer_status_history [label="offer_status_history\nid PK\noffer_id FK\nuser_id FK",]
+ offers -> offer_status_history
+users -> offer_status_history
+favorites [label="favorites\nid PK\nuser_id FK\nproduct_id o store_id FK",]
+ users -> favorites
+search_history [label="search_history\nid PK\nuser_id FK",]
+ users -> search_history
+misses [label="misses\nid PK",]
+
+requests [label="requests\nid PK",]
+
+reports [label="reports\nid PK\noffer_id FK",]
+ offers -> reports
+events [label="events\nid PK\nstore_id FK\nproduct_id FK opcional",]
+ stores -> events
+audit_logs [label="audit_logs\nid PK\nuser_id FK",]
+ users -> audit_logs
+ products -> {favorites events}
+ stores -> favorites
+ families [label="families\nid PK · category_id FK"]
+ attributes [label="attributes\nid PK · family_id FK\ncode, kind, unit, priority, choices"]
+ product_profiles [label="product_profiles\nproduct_id PK/FK\nfamily_id FK"]
+ product_values [label="product_values\nproduct_id + attribute_id PK\nfamily_id · normalized\nnumeric_value · bool_value"]
+ product_drafts [label="product_drafts\nid PK · merchant_id FK"]
+ corrections [label="corrections\nid PK · product_id FK\nuser_id FK · state"]
+ profile_history [label="profile_history\nid PK · product_id FK\nuser_id FK · antes y después"]
+ categories -> families
+ families -> {attributes product_profiles}
+ products -> product_profiles [arrowhead=tee]
+ product_profiles -> product_values
+ attributes -> product_values
+ merchants -> product_drafts
+ products -> {corrections profile_history}
+ users -> {corrections profile_history}
+
+}

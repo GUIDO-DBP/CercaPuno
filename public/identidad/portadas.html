@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es-PE">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>
+    CercaPuno · Estudio de identidad</title
+  ><style>
+    @font-face {
+      font-family: Br;
+      src: url(/identidad/titulo.woff2);
+      font-weight: 200 800;
+    }
+    body {
+      margin: 0;
+      background: #f5f2eb;
+      font: 16px/1.5 system-ui;
+      color: #101010;
+    }
+    a {
+      color: inherit;
+    }
+    h1,
+    h2 {
+      font:
+        700 34px/1.05 Br,
+        system-ui;
+      letter-spacing: -0.04em;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      background: #101010;
+      color: white;
+      padding: 18px 24px;
+      font-size: 14px;
+    }
+    header a {
+      text-decoration: none;
+    }
+    header a:first-child {
+      margin-right: auto;
+    }
+    header img {
+      display: block;
+      width: 156px;
+      filter: invert(1);
+    }
+    .top {
+      padding: 18px 5%;
+      display: flex;
+      justify-content: space-between;
+    }
+    .cover {
+      position: relative;
+      isolation: isolate;
+      color: white;
+      background: #161616 center/cover url(/editorial/mesa1600.webp);
+      min-height: clamp(430px, 38vw, 680px);
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+    .copy {
+      width: min(55%, 790px);
+    }
+    h1 {
+      font-size: clamp(44px, 5.45vw, 110px);
+      margin: 22px 0 16px;
+      letter-spacing: -0.06em;
+    }
+    em {
+      font-style: normal;
+      color: #d9bd99;
+    }
+    p {
+      max-width: 475px;
+      margin: 0 auto 30px;
+      font-size: 18px;
+    }
+    form {
+      display: flex;
+      background: white;
+      padding: 6px;
+      border-radius: 50px;
+      width: 90%;
+      margin: auto;
+      max-width: 660px;
+    }
+    input {
+      background: transparent;
+      flex: 1;
+      min-width: 0;
+      padding: 10px 20px;
+      font: inherit;
+      border: 0;
+    }
+    button {
+      background: #101010;
+      color: white;
+      border: 0;
+      border-radius: 50px;
+      padding: 17px 29px;
+      font-weight: 600;
+    }
+    span {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+    .b {
+      background-image: linear-gradient(90deg, #0008, transparent), url(/editorial/mostrador1600.webp);
+      text-align: left;
+      justify-items: start;
+    }
+    .b .copy {
+      margin-left: 8vw;
+      width: 42%;
+    }
+    .b h1 {
+      max-width: 9ch;
+    }
+    .b p,
+    .b form {
+      margin-left: 0;
+    }
+    footer {
+      padding: 28px 5%;
+      margin-bottom: 60px;
+    }
+    @media (max-width: 770px) {
+      header a:nth-child(3) {
+        display: none;
+      }
+      .copy,
+      .b .copy {
+        width: 90%;
+        margin: auto;
+      }
+      .cover {
+        background-size: auto 100%;
+      }
+      .b {
+        background-position: 25% center;
+      }
+      form {
+        width: 95%;
+      }
+      input {
+        font-size: 14px;
+        padding: 8px;
+      }
+      button {
+        padding: 16px;
+      }
+      p {
+        font-size: 16px;
+      }
+    }
+  </style>
+  <div class="top"><a href="/identidad/">← Identidad</a><a href="/">Ver el inicio activo ↗</a></div>
+  <header>
+    <a href="/"><img alt="CercaPuno" src="B-firma.svg" /></a><a href="/explorar">Explorar</a
+    ><a href="/comercios">Mapa de comercios</a><a href="/cuenta">Cuenta</a>
+  </header>
+  <div id="a" class="cover a">
+    <div class="copy">
+      <span>Puno · Perú</span>
+      <h1>Todo está <em>más cerca.</em></h1>
+      <p>Encuentra productos en Puno, compara precios y descubre qué comercios los tienen disponibles.</p>
+      <form action="/explorar">
+        <input
+          name="q"
+          aria-label="Buscar productos"
+          placeholder="Busca un producto, marca o modelo"
+        /><button>Buscar</button>
+      </form>
+    </div>
+  </div>
+  <footer>
+    A · Sobre la mesa. La tecnología y los objetos cotidianos enmarcan la búsqueda. Imagen ilustrativa
+    generada con IA.
+  </footer>
+  <header>
+    <a href="/"><img alt="CercaPuno" src="B-firma.svg" /></a><a href="/explorar">Explorar</a
+    ><a href="/comercios">Mapa de comercios</a><a href="/cuenta">Cuenta</a>
+  </header>
+  <div id="b" class="cover b">
+    <div class="copy">
+      <span>Puno · Perú</span>
+      <h1>Todo está <em>más cerca.</em></h1>
+      <p>Encuentra productos en Puno, compara precios y descubre qué comercios los tienen disponibles.</p>
+      <form action="/explorar">
+        <input
+          name="q"
+          aria-label="Buscar productos"
+          placeholder="Busca un producto, marca o modelo"
+        /><button>Buscar</button>
+      </form>
+    </div>
+  </div>
+  <footer>
+    B · En el mostrador. La entrega en tienda ocupa el primer plano. Imagen ilustrativa generada con IA.
+  </footer>
+</html>

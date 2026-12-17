@@ -1,0 +1,64 @@
+Cable HDMI de 5 metros|28|Cables|Video y audio • Dos conectores HDMI|televisor tv monitor|Altura|H5
+Audífonos inalámbricos|89.9|Audio|Diadema • Color negro|cascos auriculares bluetooth|Sonora|A1
+Mouse inalámbrico|32|Periféricos|Color verde salvia|ratón raton|Altura|M2
+Teclado mecánico compacto|125|Periféricos|Teclas crema con acento naranja||Altura|K6
+Adaptador USB-C a USB-A|15|Adaptadores|Cable corto • Acabado plateado|convertidor otg
+Memoria RAM 8 GB|95|Componentes|Módulo de 8 GB|8gb|Andes|R8
+Memoria USB 32 GB|24|Almacenamiento|Capacidad de 32 GB|pendrive flash
+Cargador USB-C 20 W|39|Energía|Para pared • Color blanco|cargador celular
+Parlante Bluetooth mini|68|Audio|Portátil • Azul marino|altavoz bocina
+Cámara web|49|Periféricos|Soporte para monitor|webcam
+Laptop de 14 pulgadas|1500|Computadoras|Acabado plateado|notebook portátil|Andes|L14
+Disco SSD 480 GB|139|Almacenamiento|Unidad interna|disco sólido
+Cable USB-C de 1 metro|12|Cables|Dos extremos USB-C • Blanco|tipo c
+Mando para videojuegos|84|Periféricos|Doble palanca|control joystick
+Router wifi|110|Redes|Cuatro antenas externas|internet
+Batería externa|72|Energía|Dos salidas USB-A|power bank powerbank
+Protoboard 830 puntos|13|Prototipado|Placa blanca de 830 puntos|breadboard
+Multímetro digital|45|Medición|Pantalla digital • Carcasa amarilla|tester
+Placa de desarrollo|34|Prototipado|Placa azul con puerto USB|microcontrolador
+Cables jumper|7|Prototipado|Juego multicolor|puentes
+LED de colores|2|Componentes|Rojo, verde y azul|diodos
+Kit de resistencias|3|Componentes|Juego de diez unidades|resistor
+Motor DC mini|6|Componentes|Corriente continua • Eje metálico|motorcito
+Sensor ultrasónico|10|Medición|Módulo con dos transductores|distancia
+Soporte para celular|14|Telefonía|Plegable • Negro|móvil smartphone
+Funda para laptop|35|Protección|Textil naranja con cierre|estuche
+Funda de silicona|12|Protección|Color celeste|case celular
+Audífonos de botón|56|Audio|Blancos con estuche|auriculares earbuds
+Mousepad gris|8|Escritorio|Bordes cosidos|alfombrilla mouse
+Soporte para laptop|48|Escritorio|Plegable • Plateado|base
+Trípode mini|22|Fotografía|Tres patas • Negro|cámara
+Reloj inteligente|99|Telefonía|Pulsera negra|smartwatch
+Esponja de cocina|1|Lavado|Doble cara • Amarillo y verde|lavavajilla
+Guantes de limpieza|5|Lavado|Par amarillo
+Paños de microfibra|6|Lavado|Juego de paños turquesa|trapos
+Cepillo de mano|5|Lavado|Mango azul
+Balde azul|8|Aseo|Con asa|cubo
+Escoba de madera|10|Aseo|Mango largo
+Recogedor gris|4|Aseo|Mango corto
+Pulverizador manual|6|Aseo|Botella blanca|atomizador
+Taza de cerámica|9|Menaje|Color azul|mug
+Recipiente con tapa|7|Conservación|Rectangular • Tapa verde|taper táper
+Tabla de bambú|15|Utensilios|Rectangular para picar
+Batidor de mano|6|Utensilios|Varillas metálicas
+Espátula de cocina|4|Utensilios|Color naranja
+Colador metálico|7|Utensilios|Con mango
+Jarra de vidrio|14|Menaje|Transparente con asa
+Sartén pequeño|25|Menaje|Color negro
+Cuaderno espiral|6|Cuadernos|Tapa terracota|libreta
+Bolígrafo azul|1|Escritura|Tinta azul|lapicero
+Organizador de escritorio|18|Organización|Compartimentos de madera|portalápices
+Notas adhesivas|3|Organización|Bloque amarillo|post it
+Lápices de colores|8|Escritura|Juego multicolor
+Tijera de oficina|5|Oficina|Mango azul|tijeras
+Grapadora negra|10|Oficina|Modelo de escritorio|engrapadora
+Clips metálicos|1|Oficina|Juego plateado
+Lámpara de escritorio|55|Iluminación|Brazo articulado • Verde|luz
+Canasta tejida|22|Organización|Rectangular con asas|cesta
+Cojín crema|18|Decoración|Forma cuadrada|almohada
+Florero de arcilla|25|Decoración|Acabado terracota|jarrón
+Botella reutilizable|16|Accesorios|Azul con asa|tomatodo
+Cinta métrica|9|Medición|Carcasa amarilla|wincha
+Linterna de bolsillo|8|Accesorios|Cuerpo negro|luz
+Paraguas naranja|19|Accesorios|Mango curvo|sombrilla

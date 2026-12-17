@@ -1,0 +1,11 @@
+digraph G {
+graph [bgcolor="white",pad=0.35,ranksep=0.48,nodesep=0.26,fontname="Arial",fontsize=21,fontcolor="#172329",labelloc=t,label="Casos de uso\n "]
+node [style="rounded,filled",shape=box,fontname="Arial",fontsize=13,color="#bdcdd6",fontcolor="#172329",fillcolor="#f1f5f7",margin="0.18,0.12"]
+edge [fontname="Arial",fontsize=11,color="#50738c",fontcolor="#174c72",arrowsize=0.74]
+rankdir=LR
+ {node [fillcolor="#174c72",fontcolor="white"] Consumidor Comerciante Administrador}
+ node [shape=ellipse]
+ Consumidor -> {"Buscar y filtrar" "Localizar comercios en el mapa" "Comparar y contactar" "Guardar favoritos" "Solicitar un artículo" "Reportar una oferta"}
+ Comerciante -> {"Registrar el local" "Importar CSV o XLSX en Pro" "Archivar y restaurar" "Vincular o crear artículos" "Cambiar precio o disponibilidad" "Revisar métricas según plan" "Solicitar cambio de plan"}
+ Administrador -> {"Revisar locales" "Examinar posibles duplicados" "Moderar usuarios y publicaciones" "Atender reportes" "Administrar categorías y planes" "Consultar auditoría"}
+}

@@ -1,0 +1,10 @@
+ALTER TABLE offers ADD COLUMN removed_at DATETIME NULL;
+CREATE TABLE imports (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ store_id INT NOT NULL, user_id INT NOT NULL,
+ fingerprint CHAR(64) NOT NULL, quantity INT UNSIGNED NOT NULL,
+ created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+ FOREIGN KEY(store_id) REFERENCES stores(id),
+ FOREIGN KEY(user_id) REFERENCES users(id),
+ UNIQUE(store_id,fingerprint)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

@@ -1,0 +1,934 @@
+/* Catálogo, comparación y geografía */
+.grid {
+  display: grid;
+  gap: 34px 22px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.card,
+.stores article {
+  position: relative;
+}
+.card > a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+.card .heart,
+.stores .heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+}
+.photo {
+  border-radius: 12px;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #efedea;
+  display: grid;
+  place-items: center;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.42s var(--ease);
+}
+.card .photo {
+  margin-bottom: 15px;
+}
+.card h3 {
+  font:
+    580 17px/1.38 Inter,
+    sans-serif;
+  letter-spacing: -0.025em;
+  margin: 4px 0 12px;
+}
+.price {
+  font-size: 25px;
+  display: flex;
+  gap: 7px;
+  align-items: baseline;
+  margin-top: auto;
+  font-variant-numeric: tabular-nums;
+}
+.card .link {
+  margin-top: 6px;
+}
+.confirmed,
+.checkStock {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.4;
+  color: var(--good);
+}
+.checkStock {
+  color: var(--warn);
+}
+.confirmed:before,
+.checkStock:before,
+.status:before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
+  display: inline-block;
+}
+.status {
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #fff2d6;
+  color: var(--warn);
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.4;
+  padding: 6px 10px;
+}
+.good {
+  color: var(--good);
+  background: #e8f6ef;
+}
+.bad {
+  color: var(--error);
+  background: #fbedec;
+}
+.stores {
+  margin-block: 22px;
+}
+.stores article > a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 58px 22px 0;
+  border-block: 1px solid var(--line);
+}
+.stores p {
+  margin: 0;
+  font-size: 14px;
+}
+.savings {
+  background: var(--graphite);
+  color: white;
+  box-shadow: 0 0 0 100vmax var(--graphite);
+  clip-path: inset(0 -100vmax);
+  padding: 44px 0;
+}
+.savings small {
+  color: #ddd;
+}
+.savings .confirmed {
+  color: #acdfbb;
+}
+.savings .checkStock {
+  color: #ffde99;
+}
+.savings .heart:not([aria-pressed='true']) {
+  color: var(--ink);
+}
+.strip .card > a {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 4px 14px;
+  align-content: start;
+}
+.strip .photo {
+  grid-row: 1/6;
+  align-self: start;
+}
+.strip .heart {
+  left: 4px;
+  top: 4px;
+  width: 32px;
+  height: 32px;
+}
+.strip .card h3 {
+  margin: 0;
+}
+.strip .link {
+  margin: 0;
+}
+.strip .card .link svg {
+  display: none;
+}
+.catalogTitle .finder {
+  width: min(43%, 540px);
+}
+.catalogTitle h1 {
+  max-width: 54%;
+}
+.toolbar,
+.compareTools {
+  margin: 25px 0;
+  border-block: 1px solid var(--line);
+  padding: 13px 0;
+  gap: 24px;
+}
+.toolbar span {
+  margin-right: auto;
+  color: var(--muted);
+}
+.toolbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  min-height: 44px;
+}
+.toolbar select,
+.compareTools select {
+  border: 0;
+  font-weight: 580;
+  padding-left: 0;
+}
+.chips,
+.pager {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.chips:empty {
+  display: none;
+}
+.chips button,
+.pager button {
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: var(--paper);
+  font-size: 14px;
+}
+.chips span {
+  margin-left: 8px;
+}
+.chips button:hover {
+  background: var(--line);
+}
+.pager {
+  justify-content: center;
+  margin-top: 42px;
+}
+.pager button {
+  width: 46px;
+  height: 46px;
+  padding: 0;
+}
+.listing {
+  display: grid;
+  grid-template-columns: clamp(212px, 18vw, 275px) 1fr;
+  gap: clamp(25px, 3.6vw, 62px);
+}
+.listing .grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.listing aside {
+  animation: enter 0.2s var(--ease);
+}
+.listing aside .form {
+  gap: 17px;
+  margin-top: 12px;
+}
+.listing .pair {
+  gap: 10px;
+}
+.listing aside .form select {
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 6px 0;
+  color: #545454;
+  background: white;
+  margin-top: 1px;
+}
+.listing aside .form label {
+  font-weight: 620;
+}
+.listing .link:hover {
+  color: var(--ink);
+}
+.listing aside .form .btn {
+  min-height: 48px;
+}
+.closeFilter,
+.scrim {
+  display: none;
+}
+@media (min-width: 851px) {
+  .listing.flip {
+    grid-template-columns: 1fr;
+  }
+  .listing.flip aside {
+    display: none;
+  }
+  .listing.flip .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.listing .single .grid {
+  grid-template-columns: 1fr;
+}
+.single,
+.detail,
+.profileSplit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+}
+.single {
+  grid-template-columns: 40% 1fr;
+  gap: 3vw;
+}
+.single h2 {
+  font-size: 29px;
+}
+.summaryOffer {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.summaryOffer .status {
+  margin: 7px 0;
+}
+.crumb {
+  margin-bottom: 28px;
+}
+.detail {
+  align-items: center;
+  max-width: 1250px;
+  margin: auto;
+}
+.detail > .photo,
+.detail .photo {
+  max-width: 540px;
+  margin: auto;
+}
+.detail .photo img {
+  object-fit: contain;
+}
+.detail .price,
+.detail h2 {
+  font-size: clamp(30px, 2.7vw, 52px);
+  margin: 7px 0 20px;
+}
+.detail h1 {
+  margin-block: 15px;
+}
+.detail .btn {
+  margin-top: 9px;
+  min-height: 52px;
+}
+.thumbs {
+  margin-block: 18px;
+}
+.thumbs img,
+.adminrow img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.thumbs button[aria-pressed='true'] {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+#ofertas,
+.related {
+  margin-top: 60px;
+}
+.compareTools {
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.compareTools select {
+  margin-right: auto;
+}
+.legend {
+  margin: 16px 0;
+}
+.comparison {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s;
+}
+.comparison.chosen {
+  background: #f8f6f1;
+}
+.comparison.located {
+  box-shadow: inset 4px 0 var(--sand);
+}
+.comparison label {
+  cursor: pointer;
+  padding: 6px 0;
+}
+.comparison > .row {
+  font-size: 13px;
+  margin-bottom: 10px;
+  gap: 14px;
+}
+.comparison > .row b {
+  background: #ebe7de;
+  padding: 4px 10px;
+  border-radius: 5px;
+}
+.offer,
+.offerHead {
+  display: grid;
+  grid-template-columns: 1.6fr 0.68fr 1.12fr minmax(172px, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+.offerHead,
+.records > .record,
+.stockHead {
+  background: var(--surface);
+  font-size: 13px;
+  color: #575757;
+  font-weight: 600;
+}
+.offerHead {
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.offer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+.offer > h3 {
+  font-size: 26px;
+}
+.offer small {
+  margin-top: 8px;
+}
+.offer > div:last-child,
+.offerHead span:last-child {
+  text-align: right;
+}
+.offer .outline {
+  padding-inline: 12px;
+}
+.report {
+  display: block;
+  min-height: 38px;
+  margin-left: auto;
+}
+.cover {
+  width: 100%;
+  height: clamp(185px, 19vw, 340px);
+  object-fit: cover;
+  border-radius: 15px;
+}
+.profileSplit {
+  margin: 36px 0 52px;
+  gap: 3vw;
+}
+.storepage h1 {
+  margin: 10px 0;
+}
+.storepage .outline {
+  margin: 14px 8px 0 0;
+  padding-inline: 14px;
+}
+.storepage .row img {
+  width: 108px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+.profileSplit .mapCanvas,
+.picker .mapCanvas {
+  height: 320px;
+}
+.mapShell {
+  position: relative;
+  animation: enter 0.24s var(--ease);
+}
+.mapShell > small,
+.mapShell > p {
+  margin: 9px 0;
+}
+.mapCanvas {
+  height: clamp(400px, 58vh, 760px);
+  width: 100%;
+  border-radius: 13px;
+  isolation: isolate;
+  background: var(--surface);
+  z-index: 0;
+}
+.mapCanvas .leaflet-control-attribution a {
+  display: inline;
+  text-decoration: underline;
+  color: var(--ink);
+}
+.leaflet-userPoint-pane,
+.leaflet-userPoint-pane * {
+  pointer-events: none !important;
+}
+.mapCanvas .pin {
+  background: transparent;
+  border: none;
+}
+.pin span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 34px;
+  border: 2px solid white;
+  border-radius: 50% 50% 50% 12%;
+  background: #141414;
+  color: white;
+  box-shadow: 0 2px 6px #0004;
+  transform: rotate(-45deg);
+  font: 700 15px Inter;
+}
+.mapCanvas .cluster {
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: white;
+  border: 3px double white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px #10101040;
+  font: 600 16px Inter;
+}
+.mapCanvas .cluster.selected {
+  color: var(--ink);
+  background: #efcd9e;
+}
+.pin span b {
+  transform: rotate(45deg);
+}
+.pin.selected span,
+.pin:hover span {
+  background: #efcd9e;
+  color: var(--ink);
+  border-color: var(--ink);
+  animation: marker 0.31s var(--ease);
+  scale: 1.13;
+}
+@keyframes marker {
+  from {
+    translate: 0 -6px;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+.mapCanvas .leaflet-tooltip {
+  font: 600 14px Inter;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+}
+.panButton {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: white;
+  padding: 12px;
+  border-radius: 7px;
+  font-weight: 570;
+}
+.switchMap {
+  display: none;
+}
+.mapFilters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.mapFilters select {
+  border-radius: 25px;
+  padding-inline: 18px;
+}
+.splitMap {
+  display: grid;
+  grid-template-columns: minmax(365px, 35%) 1fr;
+  gap: 2vw;
+}
+.shopList {
+  overflow: auto;
+  max-height: clamp(500px, 72vh, 885px);
+  padding-right: 8px;
+  scrollbar-width: thin;
+  animation: enter 0.23s var(--ease);
+}
+.shopList article {
+  border-bottom: 1px solid var(--line);
+  padding: 16px 12px 10px;
+  border-radius: 10px;
+  transition: background 0.22s;
+}
+.shopList button {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  gap: 13px;
+  text-align: left;
+}
+.shopList img,
+.mapInfo > img {
+  width: 82px;
+  height: 86px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex: none;
+}
+.shopList b {
+  flex: none;
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.shopList strong {
+  font: 660 18px/1.2 var(--display);
+}
+.shopList small {
+  margin-top: 5px;
+}
+.shopList article > a {
+  margin-left: 95px;
+}
+.shopList article:hover {
+  background: var(--surface);
+}
+.shopList article.picked {
+  background: var(--paper);
+  box-shadow: inset 3px 0 var(--ink);
+}
+.mapInfo {
+  position: relative;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 13px;
+  animation: enter 0.25s var(--ease);
+}
+.mapInfo.between {
+  padding-right: 48px;
+  justify-content: start;
+  font-size: 14px;
+}
+.mapInfo img {
+  width: 68px;
+  height: 68px;
+}
+.mapInfo .link {
+  margin-left: auto;
+}
+.dismiss {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 40px;
+  height: 40px;
+}
+.picker .pair {
+  margin-top: 14px;
+}
+@media (max-width: 1150px) {
+  .strip .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .comparison {
+    padding-inline: 6px;
+  }
+  .offer {
+    gap: 10px;
+  }
+  .offer .outline {
+    font-size: 13px;
+  }
+  .offer > h3 {
+    font-size: 22px;
+  }
+  .offerHead {
+    padding-inline: 6px;
+  }
+  .listing .grid {
+    gap: 26px 15px;
+  }
+  .card h3 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 970px) {
+  .splitMap {
+    grid-template-columns: minmax(310px, 41%) 1fr;
+  }
+  .shopList img {
+    width: 54px;
+    height: 66px;
+  }
+  .shopList article > a {
+    margin-left: 68px;
+  }
+  .shopList button {
+    gap: 8px;
+  }
+  .mapFilters select {
+    flex: 1;
+  }
+  .offerHead {
+    display: none;
+  }
+  .offer {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+  }
+  .grid,
+  .listing .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .profileSplit {
+    grid-template-columns: 1fr;
+  }
+  .compareTools select {
+    flex: auto;
+  }
+  .mapInfo.between {
+    gap: 8px;
+  }
+  .mapInfo img {
+    display: none;
+  }
+  .mapInfo .link {
+    margin: 0;
+  }
+}
+@media (max-width: 850px) {
+  .listing {
+    display: block;
+  }
+  .listing aside {
+    display: none;
+  }
+  .listing.flip aside {
+    display: block;
+    position: fixed;
+    inset: 0 0 0 auto;
+    max-width: 420px;
+    width: 94%;
+    z-index: 100;
+    background: white;
+    overflow: auto;
+    padding: 16px 24px;
+  }
+  .closeFilter {
+    display: block;
+    margin-left: auto;
+    min-height: 44px;
+    font-weight: 630;
+  }
+  .scrim {
+    position: fixed;
+    display: block;
+    inset: 0;
+    background: #0008;
+    width: 100%;
+    z-index: 99;
+  }
+  .listing .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .catalogTitle h1,
+  .catalogTitle .finder {
+    width: 100%;
+    max-width: none;
+  }
+  .detail {
+    gap: 25px;
+  }
+  .detail h1 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 700px) {
+  .grid,
+  .strip .grid,
+  .listing .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 13px;
+  }
+  .strip .card > a {
+    display: flex;
+  }
+  .strip .photo {
+    margin-bottom: 8px;
+  }
+  .strip .card h3 {
+    margin: 0 0 8px;
+  }
+  .strip .card .heart,
+  .card .heart {
+    width: 36px;
+    height: 36px;
+    top: 6px;
+    right: 6px;
+    left: auto;
+  }
+  .card h3 {
+    font-size: 15px;
+  }
+  .price {
+    font-size: 21px;
+    gap: 4px;
+  }
+  .card small {
+    font-size: 12px;
+  }
+  .card .link {
+    font-size: 12px;
+    gap: 2px;
+    min-height: 38px;
+  }
+  .card .link svg {
+    display: none;
+  }
+  .toolbar {
+    gap: 8px;
+    margin: 12px 0;
+    font-size: 13px;
+  }
+  .toolbar select {
+    font-size: 13px;
+    max-width: 124px;
+    padding: 0;
+  }
+  .toolbar button {
+    gap: 5px;
+  }
+  .single,
+  .detail,
+  .splitMap {
+    display: block;
+  }
+  .detail .photo,
+  .single .photo {
+    max-width: 390px;
+  }
+  .single .grid {
+    margin-bottom: 26px;
+  }
+  .single .card > a {
+    display: grid;
+    grid-template-columns: 36% 1fr;
+    gap: 5px 14px;
+  }
+  .single .card .photo {
+    grid-row: 1/6;
+    align-self: start;
+    margin-bottom: 0;
+  }
+  .single .card h3,
+  .single .card .link {
+    margin: 0;
+  }
+  .single .card .link {
+    min-height: 30px;
+  }
+  .single .card .heart {
+    left: 6px;
+    right: auto;
+    width: 32px;
+    height: 32px;
+  }
+  .crumb {
+    margin-bottom: 18px;
+  }
+  .compareTools {
+    gap: 8px;
+  }
+  .compareTools select {
+    width: 100%;
+  }
+  .compareTools button {
+    font-size: 13px;
+    padding: 10px 11px;
+    flex: auto;
+  }
+  .offer {
+    align-items: start;
+  }
+  .offer .outline {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .offer > div:first-child {
+    grid-column: span 2;
+  }
+  .offer > h3 {
+    font-size: 26px;
+  }
+  .offer > div:last-child {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+  }
+  .offer .status {
+    font-size: 12px;
+  }
+  .offer .report {
+    font-size: 12px;
+  }
+  .comparison > .row {
+    gap: 6px;
+  }
+  .comparison > .row b {
+    font-size: 12px;
+  }
+  .mapFilters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 18px 0;
+  }
+  .mapFilters select {
+    font-size: 13px;
+    padding-inline: 8px;
+    width: 100%;
+  }
+  .switchMap {
+    display: inline-flex;
+  }
+  .shopList {
+    max-height: none;
+    padding: 0;
+  }
+  .splitMap:not(.showMap) > div:last-child,
+  .splitMap.showMap .shopList {
+    display: none;
+  }
+  .mapCanvas {
+    height: clamp(340px, 48svh, 480px);
+  }
+  .mapInfo.between {
+    box-shadow: 0 -5px 24px #0001;
+    padding: 22px 44px 12px 16px;
+  }
+  .mapInfo.between:before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: 44%;
+    width: 12%;
+    height: 4px;
+    border-radius: 10px;
+    background: #ccc;
+  }
+  .explorer h1 {
+    font-size: 32px;
+    margin-top: 8px;
+  }
+  .explorer > .between button {
+    min-height: 40px;
+    padding: 6px 12px;
+  }
+}

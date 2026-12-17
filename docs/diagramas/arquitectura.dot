@@ -1,0 +1,18 @@
+digraph G {
+graph [bgcolor="white",pad=0.35,ranksep=0.48,nodesep=0.26,fontname="Arial",fontsize=21,fontcolor="#172329",labelloc=t,label="Arquitectura del MVP\n "]
+node [style="rounded,filled",shape=box,fontname="Arial",fontsize=13,color="#bdcdd6",fontcolor="#172329",fillcolor="#f1f5f7",margin="0.18,0.12"]
+edge [fontname="Arial",fontsize=11,color="#6b5942",fontcolor="#262626",arrowsize=0.74]
+PWA [label="Navegador\nReact · TypeScript · PWA"]
+ API [label="Express 5\nSesión y permisos",fillcolor="#174c72",fontcolor="white"]
+ SQL [label="MySQL 8.4 o MariaDB\nDatos y WebP",shape=cylinder]
+ PWA -> API [label=" REST / JSON"]
+ API -> {Catálogo Identidad Negocios Administración}
+ {Catálogo Identidad Negocios Administración} -> SQL
+ PWA -> "Service worker" -> "Caché estática"
+ PWA -> Leaflet [label=" Al abrir un mapa"]
+ Leaflet -> "OpenStreetMap" [label=" Teselas HTTPS"]
+ Negocios -> "Vista previa CSV / XLSX"
+ Identidad -> "EML local" [style=dashed,label=" Demo local"]
+ PWA -> "Indicaciones y WhatsApp" [style=dashed,label=" Solo producción"]
+ Identidad -> SMTP [style=dashed,label=" Opcional"]
+}

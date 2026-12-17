@@ -1,0 +1,64 @@
+Une una fuente de vídeo y una pantalla separadas por una habitación. Reserva holgura para las curvas del cable.|longitud=5|hdmi=2.0|resolucion=4K|hz=60|puerto=HDMI tipo A en ambos extremos|compatible=Televisor, monitor y consola con HDMI
+La diadema cubre ambas orejas. El micrófono integrado permite alternar entre llamadas y reproducción sin cambiar de equipo.|tipo=Diadema|conexion=Bluetooth|microfono=Sí|horas=18|cancelacion=No|compatible=Teléfonos y portátiles con Bluetooth|color=Negro
+El receptor ocupa un puerto del equipo y permite mover el ratón sin cable en escritorios pequeños.|conexion=Receptor USB-A|tipo=Óptico|color=Verde salvia|compatible=PC con puerto USB-A|incluye=Ratón y receptor
+El bloque compacto libera espacio para el ratón. Las funciones secundarias se activan mediante combinaciones de teclas.|tecnologia=Mecánico|formato=60%|teclas=61|switch=Lineal rojo|conexion=USB-C por cable|luz=No|distribucion=ANSI en inglés|compatible=PC con USB|color=Crema con acento naranja
+Conecta un periférico USB-A a un equipo con puerto USB-C. El tramo flexible reduce la tensión junto al puerto.|puerto=USB-C macho a USB-A hembra|interfaz=USB 3.0|acabado=Plateado|compatible=Equipos USB-C con modo anfitrión
+Módulo para ampliar la memoria de un equipo de escritorio. Comprueba la generación y las ranuras libres antes de comprar.|gb=8|ddr=DDR4|mhz=3200|modulo=DIMM|latencia=CL16|voltaje=1.35|compatible=Placa de escritorio para DDR4
+Permite llevar documentos entre equipos sin depender de una conexión a internet. El conector queda expuesto para acceso directo.|gb=32|puerto=USB-A|interfaz=USB 3.0|color=Negro
+Adaptador de pared con una salida. El perfil indicado se negocia con el dispositivo y requiere un cable compatible.|potencia=20|puerto=USB-C|voltaje=9|corriente=2.22|protocolo=USB Power Delivery|compatible=Dispositivos USB-C con PD|color=Blanco
+Altavoz de sobremesa portátil para escuchar música desde el teléfono. La autonomía depende del volumen de reproducción.|conexion=Bluetooth|potencia=5|horas=6|color=Azul marino
+El soporte se apoya sobre el borde superior de la pantalla y deja la mesa libre durante videollamadas.|resolucion=1080p|conexion=USB-A|base=Pinza para monitor|microfono=Sí
+La pantalla de 14 pulgadas favorece el transporte entre clases. El almacenamiento interno permite conservar los documentos sin conexión.|pantalla=14|ram=8|gb=256|acabado=Plateado
+Unidad interna para sustituir un disco de portátil o escritorio. Verifica el espacio de la bahía y la conexión de datos.|gb=480|interfaz=SATA III|tamano=2,5 pulgadas|tipo=SSD interno
+Los dos extremos tienen el mismo conector reversible. La longitud está pensada para unir dispositivos cercanos en una mesa.|longitud=1|puerto=USB-C a USB-C|uso=Carga y datos USB 2.0|color=Blanco
+La doble palanca permite controlar movimiento y cámara por separado. Comprueba que el juego admita mando.|conexion=Bluetooth|tipo=Dos palancas analógicas|compatible=PC con Bluetooth|color=Negro
+Permite separar equipos entre dos bandas de red inalámbrica. Las antenas exteriores se orientan según el espacio.|bandas=2,4 y 5 GHz|antenas=4|interfaz=Ethernet|color=Negro
+Las dos salidas permiten conectar accesorios con sus propios cables. La potencia de salida indicada se comparte entre ambos puertos.|bateria=10000|puerto=Dos salidas USB-A|potencia=12|color=Negro
+Placa de contactos para montar y desmontar circuitos sin soldar. El canal central deja espacio para circuitos integrados.|puntos=830|tipo=Sin soldadura|medidas=165 × 55 mm|color=Blanco|compatible=Paso de 2,54 mm
+El selector central reúne funciones de medida para revisar pequeños circuitos en una mesa de trabajo.|tipo=Digital|uso=Continuidad y medición de componentes|color=Amarillo|incluye=Instrumento y dos puntas
+Los conectores laterales facilitan montar prototipos con sensores. El puerto USB sirve para cargar los programas de ensayo.|tipo=Microcontrolador|voltaje=5|puerto=USB-B|compatible=Módulos de lógica de 5 V|color=Azul
+Los colores permiten seguir las conexiones entre una placa de pruebas y sus periféricos.|puerto=Macho a macho|longitud=0.2|uso=Puentes de protoboard|color=Multicolor
+Diodos con terminales largos para identificar estados en un prototipo. La tensión directa varía según el color.|tipo=LED indicador|color=Rojo, verde y azul|corriente=0.02|medidas=5 mm de diámetro
+Conjunto de resistencias del mismo valor para repetir montajes de prueba y comparar ramas de un circuito.|resistencia=330|potencia=0.25|cantidad=10|tipo=Axial
+Motor de eje metálico para maquetas pequeñas. La corriente indicada corresponde al giro sin carga.|tipo=Corriente continua|voltaje=3|corriente=0.1|medidas=25 × 20 mm
+El par de transductores emite y recibe pulsos para estimar la distancia frontal en un prototipo.|tipo=Ultrasónico|voltaje=5|rango=2 a 400 cm|compatible=Controlador de lógica de 5 V
+La base sostiene el teléfono en vertical y se pliega al guardarla. Comprueba el grosor del equipo con la funda puesta.|material=Plástico|plegable=Sí|color=Negro|compatible=Teléfonos de hasta 12 mm de grosor
+El cierre permite guardar el portátil dentro de una mochila. Compara las medidas exteriores del equipo con el espacio interior.|material=Textil|tamano=Interior de 34 × 24 cm|cierre=Cremallera|color=Naranja
+La cubierta flexible deja libre la esquina de la cámara. Verifica el recorte de la lente y la posición de los botones.|material=Silicona|color=Celeste|compatible=Teléfono de muestra P6|tipo=Cubierta trasera
+El estuche reúne los dos auriculares para el transporte. La autonomía corresponde a una carga de los auriculares fuera del estuche.|tipo=Botón|conexion=Bluetooth|microfono=Sí|horas=4|cancelacion=No|compatible=Dispositivos con Bluetooth|color=Blanco|incluye=Dos auriculares y estuche
+La zona textil ofrece una superficie continua para el sensor del ratón. El contorno cosido protege el borde del uso diario.|material=Textil y caucho|medidas=25 × 20 cm|acabado=Bordes cosidos|color=Gris
+Eleva la pantalla sobre la mesa y deja espacio debajo del equipo. El armazón puede plegarse para el traslado.|material=Aluminio|plegable=Sí|compatible=Portátiles de 13 a 15 pulgadas|color=Plateado
+Las tres patas cortas permiten apoyar una cámara en una mesa para tomar fotos sin sostenerla con la mano.|base=Rosca de un cuarto de pulgada|material=Plástico y metal|color=Negro|uso=Cámara compacta
+La pantalla de muñeca muestra avisos del teléfono enlazado. La duración varía con el brillo y la frecuencia de notificaciones.|conexion=Bluetooth|horas=36|compatible=Teléfono con aplicación compatible|color=Negro
+La cara suave forma espuma y la fibra ayuda a retirar residuos adheridos. Escoge la cara según el acabado de la vajilla.|material=Espuma y fibra|medidas=10 × 7 cm|uso=Lavado de vajilla|cantidad=1
+El par cubre las manos durante la limpieza doméstica. Revisa la talla y el material antes de elegirlo.|material=Látex|tamano=M|color=Amarillo|incluye=Un guante izquierdo y uno derecho
+El tejido recoge polvo y humedad en superficies lisas. Los paños pueden reservarse para distintas zonas de la casa.|material=Microfibra|medidas=30 × 30 cm|uso=Limpieza de muebles|color=Turquesa
+El asa superior deja los dedos separados de las cerdas y facilita frotar superficies pequeñas.|material=Plástico y nailon|uso=Lavado de superficies|color=Azul|tipo=Cepillo con asa
+El asa móvil facilita llevar agua de una habitación a otra. La boca ancha permite introducir un paño.|litros=10|material=Plástico|color=Azul|uso=Limpieza doméstica
+El mango largo permite barrer de pie. Las fibras se distribuyen a lo ancho para recoger partículas secas.|material=Madera y fibra vegetal|longitud=1.2|uso=Barrido en seco|tipo=Escoba recta
+El mango corto ayuda a apoyar el borde contra el suelo al recoger residuos con una escoba de mano.|material=Plástico|tipo=Mango corto|color=Gris|uso=Recogida de residuos secos
+El gatillo permite distribuir agua en pequeñas cantidades sobre plantas de interior o paños.|litros=0.5|material=Plástico|uso=Rociado de agua|color=Blanco
+El asa lateral facilita sujetar la taza al servir una bebida individual. El volumen se refiere al llenado hasta el borde.|material=Cerámica|litros=0.32|color=Azul|uso=Bebidas
+El cuerpo transparente permite ver el contenido sin levantar la tapa. Comprueba la altura de la repisa antes de apilar recipientes.|litros=2|material=Plástico|medidas=20 × 14 × 9 cm|tamano=Mediano|cierre=Tapa a presión|color=Transparente con tapa verde|uso=Guardar alimentos
+La ranura de un extremo sirve para trasladar la tabla o colgarla después del secado.|material=Bambú|medidas=30 × 20 cm|uso=Corte de verduras|tipo=Rectangular
+Los aros de alambre incorporan aire al mover mezclas ligeras dentro de un recipiente.|material=Acero inoxidable|longitud=0.25|uso=Batir huevos y salsas|tipo=Varillas manuales
+La pala plana permite recoger restos de masa de las paredes de un bol y pasar la mezcla a un molde.|material=Silicona|longitud=0.26|color=Naranja|uso=Repostería
+La malla curva retiene partículas pequeñas al colar líquidos. El mango permite apoyarlo sobre otro recipiente.|material=Acero inoxidable|diametro=14|tipo=Malla fina con mango|uso=Colar infusiones
+El pico dirige el líquido hacia el vaso y el cuerpo transparente deja ver cuánto queda al servir.|material=Vidrio|litros=1.5|color=Transparente|uso=Servir agua
+La base compacta ocupa poco espacio en la cocina. El diámetro corresponde al borde superior de la sartén.|material=Aluminio|diametro=18|color=Negro|uso=Porciones individuales
+La espiral facilita doblar la cubierta hacia atrás en mesas pequeñas. La cuadrícula ayuda a alinear operaciones y gráficos.|hojas=100|rayado=Cuadriculado|tamano=A5|papel=Bond|union=Espiral|material=Cartón|color=Terracota
+La punta media deja un trazo continuo para apuntes. El pulsador retrae la punta al guardarlo.|tinta=Azul|punta=0.7|material=Plástico|tipo=Retráctil
+Los separadores permiten clasificar lápices y utensilios por altura sin ocupar todo el escritorio.|material=Madera|medidas=16 × 10 × 11 cm|uso=Ordenar útiles|tipo=Compartimentos abiertos
+Las hojas se desprenden de una en una para marcar páginas o dejar recordatorios breves.|hojas=100|tamano=76 × 76 mm|papel=Papel adhesivo|color=Amarillo
+Las minas de distintos tonos permiten sombrear dibujos y diferenciar áreas en un esquema.|material=Madera|tipo=Lápices de color|uso=Dibujo escolar|color=Multicolor
+Las hojas metálicas permiten hacer cortes rectos en papel y cartulina fina con apoyo de la mano.|material=Acero y plástico|longitud=0.17|color=Azul|uso=Oficina
+El brazo superior se levanta para cargar las grapas. Comprueba el código del consumible al reponerlo.|compatible=Grapas 26/6|tipo=De escritorio|color=Negro|material=Metal y plástico
+El alambre doblado agrupa documentos de forma temporal sin perforar las hojas.|material=Acero|tamano=33 mm|color=Plateado|uso=Sujetar papel
+El brazo articulado orienta el haz hacia un libro o una zona de trabajo sin desplazar la base.|tipo=De escritorio|potencia=7|material=Metal|color=Verde
+Las asas laterales facilitan retirar la canasta de una repisa y transportar objetos ligeros.|material=Fibra vegetal|medidas=32 × 24 × 18 cm|uso=Organización de estantes|color=Natural
+El formato cuadrado permite combinarlo con otros cojines y elegir una funda según el ancho de la cara frontal.|material=Textil con relleno de poliéster|medidas=40 × 40 cm|color=Crema|uso=Apoyo en sofá
+La boca estrecha mantiene juntos los tallos. La base ancha deja espacio para distribuir un ramo seco.|material=Arcilla|medidas=24 cm de alto|acabado=Terracota mate|uso=Flores secas
+El asa de la tapa permite llevar la botella junto a una mochila. El tapón se retira para rellenarla.|litros=0.75|material=Acero inoxidable|cierre=Rosca|color=Azul
+La cinta se recoge en su carcasa para transportar la herramienta entre mediciones de muebles.|longitud=3|material=Acero|tipo=Retráctil|color=Amarillo
+El cuerpo cilíndrico cabe en un bolsillo y la correa facilita sujetar la linterna al caminar.|tipo=LED|material=Aluminio|color=Negro|alcance=20
+El mango curvo permite colgar el paraguas al llegar. El diámetro indicado corresponde a la cubierta abierta.|diametro=102|material=Poliéster|tipo=Mango curvo|color=Naranja

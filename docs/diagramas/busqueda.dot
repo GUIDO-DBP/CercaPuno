@@ -1,0 +1,16 @@
+digraph G {
+graph [bgcolor="white",pad=0.35,ranksep=0.48,nodesep=0.26,fontname="Arial",fontsize=21,fontcolor="#172329",labelloc=t,label="Flujo de búsqueda\n "]
+node [style="rounded,filled",shape=box,fontname="Arial",fontsize=13,color="#bdcdd6",fontcolor="#172329",fillcolor="#f1f5f7",margin="0.18,0.12"]
+edge [fontname="Arial",fontsize=11,color="#50738c",fontcolor="#174c72",arrowsize=0.74]
+"Texto y filtros" -> "Texto y unidades" -> "Tipo y valores de atributos" -> "Ofertas públicas dentro del plan"
+ "Ofertas públicas dentro del plan" -> "Filtros por oferta y distancia" -> "Agrupar por artículo y ordenar"
+ "Agrupar por artículo y ordenar" -> "¿Coincidencias?"
+ "Ficha y comparación" -> "2 a 4 productos compatibles"
+ "¿Coincidencias?" [shape=diamond,fillcolor="#e9f5ef"]
+ "¿Coincidencias?" -> "Página de resultados" [label=" Sí"]
+ "Página de resultados" -> "Ficha y comparación" -> "Selección · lista o mapa" -> "Consulta al local"
+ "¿Coincidencias?" -> "Sugerir variante si existe" [label=" Sin resultados"]
+ "Sugerir variante si existe" -> "Texto y filtros" [label=" Solo si acepta",style=dashed]
+ "¿Coincidencias?" -> "Cambiar filtros o solicitar artículo" [label=" No"]
+ "Cambiar filtros o solicitar artículo" -> "Contador de términos sin oferta" [label=" Si tampoco coincide sin filtros",style=dashed]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "cercapuno",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/local.mjs --setup",
+    "local": "node scripts/local.mjs",
+    "dev": "node server/start.mjs --dev",
+    "start": "node server/start.mjs",
+    "migrate": "node server/migrate.mjs",
+    "seed": "node server/seed.mjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "node tests/run.mjs",
+    "e2e": "node tests/browser.mjs",
+    "test:all": "npm run build && npm test && npm run e2e && node tests/maps.mjs && node tests/visual.mjs && node tests/specs.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@types/leaflet": "^1.9.23",
+    "cookie-parser": "^1.4.7",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "fflate": "^0.8.4",
+    "helmet": "^9.0.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.92.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.27.0",
+    "nodemailer": "^10.6.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "read-excel-file": "^9.3.28",
+    "sharp": "^0.35.6",
+    "write-excel-file": "^4.1.17",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "supertest": "^7.3.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  }
+}
